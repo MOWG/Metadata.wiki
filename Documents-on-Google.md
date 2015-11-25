@@ -1,2 +1,3 @@
 Some of our spreadsheets are being edited collaboratively and therefore maintained as Google Spreadsheets. As these documents are finalized, they should be converted to csv or txt files and uploaded into the repo.
 
+(MIxS_MOWG_PetraComparison) [https://docs.google.com/spreadsheets/d/16GosUaOUgc2wJcZMe0TLzHehRtZ_9zD1w81oai3ugVg/edit#gid=1575608703&vpid=A2]: Compares MOWG's suggestions for a MIXS plant package to Petra's suggestions
